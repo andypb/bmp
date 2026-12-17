@@ -1,12 +1,34 @@
-# bestmanplan
+# OpenClosed Solutions website
 
-This project is generated with [yo angular generator](https://github.com/yeoman/generator-angular)
-version 0.15.1.
+A simple static website for OpenClosed Solutions Ltd., a software consultancy. It is plain HTML and CSS, with no build step and no JavaScript.
 
-## Build & development
+## Structure
 
-Run `grunt` for building and `grunt serve` for preview.
+```
+docs/
+  index.html      Home
+  services.html   Services
+  contact.html    Contact
+  about.html      About
+  404.html        Not-found page (GitHub Pages serves it automatically)
+  styles.css      Shared stylesheet
+  favicon.ico
+  robots.txt
+  .nojekyll       Tells GitHub Pages to serve the files as they are, without Jekyll
+```
 
-## Testing
+Every page repeats the same header, nav and footer. If you add a page, copy an existing one and add a link to the `<nav>` of every page.
 
-Running `grunt test` will run the unit tests with karma.
+## Preview locally
+
+```sh
+python3 -m http.server --directory docs 8000
+```
+
+Then open http://localhost:8000.
+
+## Deploy
+
+GitHub Pages serves the `docs/` folder of the `master` branch
+(Settings → Pages → Build and deployment → Deploy from a branch → `master` / `/docs`).
+Each push to `master` publishes the site.
