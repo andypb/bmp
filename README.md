@@ -2,6 +2,8 @@
 
 A simple static website for OpenClosed Solutions Ltd., a software consultancy. It is plain HTML and CSS, with no build step and no JavaScript.
 
+**Note:** This is an alternate repository for the website, which is hosted on GitHub Pages, to andypb.github.io. main repo.
+
 ## Structure
 
 ```
